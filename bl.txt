@@ -1,1 +1,1 @@
-vless://627d2f8b-732f-4089-9288-9eb48b9d3a39@18.136.202.250:443?security=reality&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&pbk=jWtytRxB31Gi9JFRAOqEfspHv-wcVnDRWQzbAViSi2c&sid=183dc5f4be0abfb8&path=%2F#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%5BBL%5D
+vless://04fa7947-c1e9-4739-898b-1c5236851277@98.92.231.155:52784?encryption=none&security=reality&type=tcp&sni=wwwqa.microsoft.com&fp=chrome&pbk=TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8&sid=972f&spx=%2F77d2e1a54494893#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Ashburn%20%7C%20%5BBL%5D
